@@ -30,7 +30,7 @@ n subsystem (m and h are the same)
 
 The alpha n subsystem. (alpha m looks very similar with different constants)
 
-https://user-images.githubusercontent.com/97854213/149679845-f2e0e31f-283f-439b-b0f6-7d57f79783d1.png
+![](https://user-images.githubusercontent.com/97854213/149679845-f2e0e31f-283f-439b-b0f6-7d57f79783d1.png)
 
 The beta n subsystem. (beta m and alpha h have similar designs with different constants)
 

@@ -18,4 +18,24 @@ alpha and beta input equations
 
 voltage output for 100ms, 7 action potentials are generated from the current step implemented in the system. In order to get initial values for the differential equations (V, n, m, and h) the input was cut off and the system was allowed to run to resting. At resting the values were obtained and then implemented. 
 
+![](https://user-images.githubusercontent.com/97854213/149679826-5ce17574-bf0f-46f3-aa8f-220541a01f31.png)
+
+entire simulink model
+
+![](https://user-images.githubusercontent.com/97854213/149679837-633b9062-608a-4764-8fdc-0b63b222fcaf.png)
+
+n subsystem (m and h are the same)
+
+![](https://user-images.githubusercontent.com/97854213/149679841-d1c1f407-cbfd-4118-8c20-75b744fb5b4d.png)
+
+The alpha n subsystem. (alpha m looks very similar with different constants)
+
+https://user-images.githubusercontent.com/97854213/149679845-f2e0e31f-283f-439b-b0f6-7d57f79783d1.png
+
+The beta n subsystem. (beta m and alpha h have similar designs with different constants)
+
+![](https://user-images.githubusercontent.com/97854213/149679851-51869781-c3e6-4238-b805-7d76096b5c74.png)
+
+beta h subsystem
+
 

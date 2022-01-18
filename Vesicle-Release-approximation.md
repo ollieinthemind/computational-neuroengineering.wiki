@@ -8,4 +8,4 @@ And using the parameters given, lambda = 0.4 for normal conditions. This gives u
 
 As seen from the graph there are a large amount of failures, which is expected given the probability of releasing zero vesicles is about 67%.
 
-See matlab code in <code>
+See matlab code in <<>> code

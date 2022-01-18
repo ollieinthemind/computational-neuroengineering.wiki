@@ -28,9 +28,9 @@ For 1000 seconds the system takes a drastic turn, and the model becomes unstable
 ![](https://user-images.githubusercontent.com/97854213/150036270-91593823-d6d7-4f57-8ea1-ba51611cca81.png)
 
 This is mainly due to the fact of the weighting system and that the first and second input shoot off to infinity. There is a limitation to the system in that there aren’t limits to the weights. The rule that is implemented in this model is that all weights must add up to 1 however this is not the only thing needed for the system to be stable, there has to be a ceiling and a floor for the weights so that they don’t shoot to infinity (or negative infinity). To stabilize the system we might add the fact that weights can not exceed 1 or go below 0 so that over a long period of time, the weights stay stable. The values obtained from this unstable system at 1000 seconds:
-u*_1 = 3.034*109
-u*_2 = -4.886*109
-u*_3 = 1.852*109
+u*_1 = 3.034*10^9
+u*_2 = -4.886*10^9
+u*_3 = 1.852*10^9
 
 
 Overall SIMULINK model

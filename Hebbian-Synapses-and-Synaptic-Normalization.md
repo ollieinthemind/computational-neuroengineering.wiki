@@ -43,3 +43,5 @@ Synaptic normalization subsystem:
 ![](https://user-images.githubusercontent.com/97854213/150036288-8cebbd64-2776-42ac-b93b-73fd71b66249.png)
 
 
+Hebbian models are feedforward networks with instantaneous responses compared to synaptic changes. Input-output correlations drive changes
+of synaptic weights. BCM (Bienenstock, Cooper, and Munro) or covariance rules allow LTD, and sliding thresholds or synaptic normalization allow stability.

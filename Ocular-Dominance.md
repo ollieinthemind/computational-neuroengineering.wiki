@@ -13,7 +13,7 @@ When we change sigma 2 to be 32 instead of 16 we’ll see the frequency of the b
 ![](https://user-images.githubusercontent.com/97854213/150042889-bb2c16aa-5edb-40e0-8722-38a68fb1aea3.png)
 We can see the lack of bands at the final time at the bottom of the plot. There are about twice as many in the initial (normal) plot than in this altered plot. 
 
-When Sarah X changes sigma 1 to 4 we can see the effect of the compensation. 
+When we change sigma 1 to 4 we can see the effect of the compensation. 
 ![](https://user-images.githubusercontent.com/97854213/150042898-5794bac8-7a4e-49f2-b14d-ad2f641c9c59.png)
 While this is closer to normal than before, the frequency could still be a little larger in order to better compare. I would say she undercompensated, because when sigma 1 is changed to 1, the final plot is more closer to normal:
 ![](https://user-images.githubusercontent.com/97854213/150042909-0a861126-2c58-4f11-9856-1bfe6a6cbbf7.png)
